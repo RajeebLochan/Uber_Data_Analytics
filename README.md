@@ -1,6 +1,6 @@
 # 🚕 Uber Data Analytics Project
 
-This repository contains a Power BI project developed to analyze Uber ride data. The project visualizes important KPIs such as total trips, total fare, average trip duration, distance covered, and the percentage of night trips. The goal is to extract actionable insights from raw ride data using interactive dashboards and data visualization techniques.
+This repository contains a Power BI project developed to analyze Uber ride data. The project visualizes important KPIs such as total trips, total fare, total trip duration, distance covered, and the percentage of night trips. The goal is to extract actionable insights from raw ride data using interactive dashboards and data visualization techniques.
 
 ---
 
@@ -16,6 +16,13 @@ This repository contains a Power BI project developed to analyze Uber ride data.
 
 ## 📦 Project Structure
 
+```
+uber_data_analytics/
+├── Project Dashboard/
+│   └── Uber Data Analysis.pbix   # Power BI report
+├── Screenshots/                  # Dashboard screenshots (PNG)
+└── README.md
+```
 
 ---
 
@@ -50,10 +57,10 @@ This repository contains a Power BI project developed to analyze Uber ride data.
 
 The dashboard is divided into multiple views:
 
-1. **KPI Summary** – Showcasing total trips, fare, and average duration.
+1. **KPI Summary** – Showcasing total trips, total fare, total duration, total distance, and night shift %.
 2. **Trends View** – Visualizing trips by month, day, and time.
 3. **Night Trip Analysis** – Pie chart/line graph showing night trip trends.
-4. **Filters and Slicers** – Year, Month, and Time of Day for drill-down analysis.
+4. **Filters and Slicers** – Month & Year, Day, and Location for drill-down analysis.
 
 You can find all visual examples in the `/Screenshots/` folder.
 
